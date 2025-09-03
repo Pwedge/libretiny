@@ -18,7 +18,8 @@ platform: PlatformBase = env.PioPlatform()
 board: PlatformBoardConfig = env.BoardConfig()
 
 python_deps = {
-    "ltchiptool": ">=4.12.0,<5.0",
+    # "ltchiptool": ">=4.12.0,<5.0",
+    "ltchiptool": "git+https://github.com/Pwedge/ltchiptool.git@rtl8710cf"
 }
 env.SConscript("python-venv.py", exports="env")
 env.ConfigurePythonVenv()
